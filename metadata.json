@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Cherry Cipher: The Blossom Oracle",
+  "description": "An interactive, visually stunning alchemist cryptography puzzle disguised as a digital terrarium. Solved riddles physically grow other branches, blossoming glowing cherry runic specimens into your collection basket.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
